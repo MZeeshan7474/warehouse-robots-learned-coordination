@@ -1,0 +1,4 @@
+numpy
+pillow>=10.0
+matplotlib
+pytest

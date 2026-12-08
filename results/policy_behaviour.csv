@@ -1,0 +1,6 @@
+situation,decisions,follow (%),wait (%),reroute near (%),reroute far (%),give way (%)
+Path clear,40625,90.4,0.0,7.9,0.5,1.2
+"Path clear, robot ahead coming towards me",6092,67.3,0.0,27.8,0.3,4.5
+Blocked head-on,7948,59.1,0.3,20.0,1.8,18.8
+Blocked behind a robot picking at the station,3105,72.0,19.5,0.3,8.2,0.0
+Blocked in a station queue,5370,91.4,1.9,2.0,3.7,1.0

@@ -1,0 +1,8 @@
+method,robots,seeds,steps,throughput_per_1000_mean,throughput_per_1000_sd,throughput_per_robot_mean,throughput_per_robot_sd,mean_completion_time_mean,mean_completion_time_sd,wait_fraction_mean,wait_fraction_sd,stuck_fraction_mean,stuck_fraction_sd
+rule_based,4,10,2000,100.65,3.4161,25.16,0.8548,25.047,0.8511,0.0162,0.003,0.0,0.0
+rule_based,8,10,2000,188.0,4.6607,23.501,0.5819,25.771,0.6257,0.0488,0.0028,0.0,0.0
+rule_based,12,10,2000,260.55,3.8976,21.712,0.3245,27.231,0.3349,0.0815,0.0018,0.0,0.0
+rule_based,16,10,2000,318.15,4.1099,19.884,0.257,29.48,0.3162,0.109,0.0026,0.0,0.0
+rule_based,24,10,2000,414.05,6.4224,17.251,0.2685,33.818,0.5304,0.1611,0.0043,0.0,0.0
+rule_based,32,10,2000,489.75,5.8369,15.307,0.1823,38.085,0.5245,0.2049,0.0029,0.0,0.0
+rule_based,48,10,2000,569.25,8.4072,11.859,0.1745,50.638,0.6559,0.2808,0.0027,0.0,0.0
