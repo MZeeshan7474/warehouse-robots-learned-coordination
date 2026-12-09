@@ -138,6 +138,22 @@ tests/                  collision, shelf and repeatability checks
 2. Other layouts, to test how well the policy transfers.
 3. A pure learned policy without A* routes, as a third method.
 
+## How to cite
+
+If you use this code or build on this work, in a paper or anywhere else, please cite it:
+
+```bibtex
+@software{younas2026warehouserobots,
+  author  = {Younas, Muhammad Zeeshan},
+  title   = {Warehouse Robots: Rule-Based Planning versus Learned Coordination},
+  year    = {2026},
+  version = {1.0.0},
+  url     = {https://github.com/MZeeshan7474/warehouse-robots-learned-coordination}
+}
+```
+
+GitHub also shows a "Cite this repository" button on this page, generated from `CITATION.cff`.
+
 ## Author
 
 Muhammad Zeeshan Younas, Southern Methodist University

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Warehouse Robots: Rule-Based Planning versus Learned Coordination"
+abstract: >-
+  A grid warehouse simulation in which robots carry shelves, comparing a rule-based planner with a learned hybrid coordination policy.
+authors:
+  - family-names: Younas
+    given-names: Muhammad Zeeshan
+    orcid: "https://orcid.org/0000-0002-5245-9812"
+version: 1.0.0
+date-released: "2026-12-08"
+repository-code: "https://github.com/MZeeshan7474/warehouse-robots-learned-coordination"
+keywords:
+  - reinforcement learning
+  - multi-robot coordination
+  - warehouse simulation
+  - path planning
