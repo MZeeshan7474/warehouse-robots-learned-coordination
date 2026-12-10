@@ -39,10 +39,10 @@ The default warehouse is 28 by 19 cells with 252 shelves and 4 packing stations.
 
 ## Method 1: rule-based planner
 
-`warehouse/planner.py` is the classic decentralised scheme:
+`warehouse/planner.py` is a decentralised scheme:
 
 1. Orders go to the nearest free robot (this dispatcher lives in the simulator, so both methods share it).
-2. Each robot follows the shortest A* path to its target.
+2. Each robot follows the shortest A* [1] path to its target.
 3. A blocked robot waits for one or two steps, then replans around the robots next to it.
 4. If there is no way around, it steps aside into a free cell to give way.
 
@@ -62,7 +62,7 @@ The waiting time, the replanning radius and the give-way probability were tuned 
 
 Each robot sees only its own surroundings (37 numbers): its task, how long it has been blocked, what is on the next six cells of its path and whether those robots are coming towards it, whether it is about to enter a one-cell aisle, and how busy its station is.
 
-One network is shared by all robots and trained with PPO (`train.py`). Training mixes fleet sizes of 8, 16, 24, 32 and 48, so the same policy works for any number of robots. The network, backpropagation and the Adam optimiser are written in plain NumPy (`warehouse/policy.py`), so the project needs no deep learning library. Training takes about five minutes on a two-core CPU.
+One network is shared by all robots and trained with PPO [2] (`train.py`). Training mixes fleet sizes of 8, 16, 24, 32 and 48, so the same policy works for any number of robots. The network, backpropagation and the Adam optimiser [3] are written in plain NumPy (`warehouse/policy.py`), so the project needs no deep learning library. Training takes about five minutes on a two-core CPU.
 
 ### Training
 
@@ -137,6 +137,14 @@ tests/                  collision, shelf and repeatability checks
 1. Stress scenarios: a rush of orders in one zone and a broken-down robot in an aisle.
 2. Other layouts, to test how well the policy transfers.
 3. A pure learned policy without A* routes, as a third method.
+
+## References
+
+[1] P. E. Hart, N. J. Nilsson and B. Raphael, "A Formal Basis for the Heuristic Determination of Minimum Cost Paths," IEEE Transactions on Systems Science and Cybernetics, vol. 4, no. 2, pp. 100-107, 1968. https://doi.org/10.1109/TSSC.1968.300136
+
+[2] J. Schulman, F. Wolski, P. Dhariwal, A. Radford and O. Klimov, "Proximal Policy Optimization Algorithms," arXiv:1707.06347, 2017. https://arxiv.org/abs/1707.06347
+
+[3] D. P. Kingma and J. Ba, "Adam: A Method for Stochastic Optimization," International Conference on Learning Representations (ICLR), 2015. https://arxiv.org/abs/1412.6980
 
 ## How to cite
 
