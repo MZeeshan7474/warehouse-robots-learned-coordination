@@ -162,6 +162,10 @@ If you use this code or build on this work, in a paper or anywhere else, please 
 
 GitHub also shows a "Cite this repository" button on this page, generated from `CITATION.cff`.
 
+## License
+
+Copyright (c) 2026 Muhammad Zeeshan Younas. Released under the [MIT License](LICENSE). You may use, modify, and redistribute this code provided the copyright notice is kept. If you use this work, please cite it.
+
 ## Author
 
 Muhammad Zeeshan Younas, Southern Methodist University
